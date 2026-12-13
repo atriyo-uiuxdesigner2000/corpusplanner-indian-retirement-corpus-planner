@@ -1,0 +1,6 @@
+{
+  "name": "ArthaPlan — Indian Retirement Corpus Planner",
+  "description": "Privacy-first Indian retirement corpus calculator with dual lifestyle and medical inflation, step-up SIPs, milestone expenses, post-tax drag, and sequence-of-returns stress testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
